@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
+
+:root {
+  --bg-vinho: #16090c;
+  --bg-vinho-card: #220e13;
+  --bg-faixa: #2a1117;
+  --dourado: #d4a359;
+  --dourado-claro: #e6ba73;
+  --texto: #f5efe6;
+  --texto-suave: #c4b5ab;
+  --borda: #3d1d24;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-vinho);
+  color: var(--texto);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.5;
+}
+
+h1, h2, h3, .logo-titulo {
+  font-family: 'Cinzel', serif;
+  font-weight: 600;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
